@@ -580,4 +580,11 @@
                 padding: 60px 0 20px;
             }
         }
+        /* khadija section */
+         body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark-color);
+            overflow-x: hidden;
+        }
     
